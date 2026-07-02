@@ -1,0 +1,11 @@
+# Compiled binaries
+student_app
+
+# Intermediate object files
+*.o
+
+# Local binary database files
+*.dat
+
+# OS generated files
+.DS_Store
